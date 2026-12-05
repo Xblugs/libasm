@@ -18,7 +18,7 @@ ft_calloc:	;; void *ft_calloc(size_t nmemb, size_t size);
 	
 	xor rcx, rcx
 	mov rdx, rax	;; copy rax to preserve the base ptr
-	.check:
+.check:
 	cmp rcx, r12
 	jne .loop
 

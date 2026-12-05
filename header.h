@@ -35,7 +35,7 @@
 #define END				"\e[0m"
 
 /*
-	On schoo computer (x64):
+	On school computer (x64):
 	Size of bool: 1
 	Size of _Bool: 1
 	Size of short: 2
